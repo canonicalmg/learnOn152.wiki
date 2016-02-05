@@ -6,3 +6,9 @@ In order to get jquery to work with meteor, you have to make sure the DOM has lo
     `$('#button2').click(function(){`
       `$("#testDiv").append("<p>" + theval + "</p>");`
     `});`
+
+#Querying Models in meteor
+`var thisTask2 = Tasks.findOne({`
+        `pseudoID: 1`
+      `});`
+Returns the task with a pseudoID of 1
