@@ -55,3 +55,11 @@ Database (mongoDB)
     `pertainsToTopic = foreignKey ( Topic) //what the unlock is associated with`
     `whatItUnlocks = foreignKey (Topic) //what gets unlocked`
 `}`
+
+___
+Grid TODO:
+-User-created Topics randomly get assigned a coordinate (preferably near it's parent?)
+-User-created Topics need a parent and child node relationship (dropdown? text auto-complete search?)
+-Selected node will be largest, parent node will be 2nd largest, children will be smallest (also color separated)
+-Every time grid is initialized, size of nodes, which nodes appear, and edges will be dynamic. But positions are static in DB
+-onClick of node will take you to it's corresponding topic's page
