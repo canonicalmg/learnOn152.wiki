@@ -58,8 +58,8 @@ Database (mongoDB)
 
 ___
 Grid TODO:
--User-created Topics randomly get assigned a coordinate (preferably near it's parent?)
--User-created Topics need a parent and child node relationship (dropdown? text auto-complete search?)
--Selected node will be largest, parent node will be 2nd largest, children will be smallest (also color separated)
--Every time grid is initialized, size of nodes, which nodes appear, and edges will be dynamic. But positions are static in DB
--onClick of node will take you to it's corresponding topic's page
+1. -User-created Topics randomly get assigned a coordinate (preferably near it's parent?)
+2. -User-created Topics need a parent and child node relationship (dropdown? text auto-complete search?)
+3. -Selected node will be largest, parent node will be 2nd largest, children will be smallest (also color separated)
+4. -Every time grid is initialized, size of nodes, which nodes appear, and edges will be dynamic. But positions are static in DB
+5. -onClick of node will take you to it's corresponding topic's page
